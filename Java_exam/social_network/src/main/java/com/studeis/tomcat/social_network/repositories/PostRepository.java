@@ -1,0 +1,14 @@
+package com.studeis.tomcat.social_network.repositories;
+
+import com.studeis.tomcat.social_network.models.Post;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.List;
+
+@Repository
+public interface PostRepository extends JpaRepository<Post, Long> {
+    List<Post> findAllByUserId(Long userId);
+    List<Post> findByUserId(Long userId);
+    List<Post> findAll();
+}
