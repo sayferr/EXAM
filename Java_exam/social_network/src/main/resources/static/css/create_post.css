@@ -20,87 +20,75 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
-/* Основной контейнер */
 .post-form-container {
-    max-width: 480px;
+    max-width: 520px;
     margin: 60px auto;
     background: var(--panel);
-    padding: 28px;
+    padding: 26px;
     border-radius: 14px;
-    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.45);
 }
 
-/* Заголовок */
 .post-form-container h2 {
-    margin-bottom: 20px;
     text-align: center;
+    margin-bottom: 20px;
+    font-size: 26px;
     font-weight: 600;
-    color: var(--text);
 }
 
-/* Надписи */
 label {
     display: block;
-    font-size: 0.95rem;
+    margin: 14px 0 6px;
     color: var(--muted);
-    margin-bottom: 6px;
+    font-size: 0.95rem;
 }
 
-/* Текстовое поле */
 textarea {
     width: 100%;
-    min-height: 140px;
+    min-height: 120px;
+    resize: vertical;
     padding: 12px;
-    margin-bottom: 18px;
     border-radius: 10px;
     background: var(--card);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255,255,255,0.07);
     color: var(--text);
     font-size: 1rem;
-    resize: vertical;
 }
 
-/* Файл */
 input[type="file"] {
-    background: var(--card);
-    padding: 10px;
-    border-radius: 10px;
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    margin-bottom: 22px;
-    width: 100%;
+    margin: 10px 0 20px;
+    color: var(--muted);
 }
 
-/* Кнопки */
 .btn {
     width: 100%;
-    padding: 14px;
+    padding: 12px;
+    border-radius: 10px;
     background: var(--accent);
     border: none;
+    cursor: pointer;
     color: white;
     font-size: 1rem;
-    border-radius: 10px;
-    cursor: pointer;
-    transition: 0.25s ease;
-    font-weight: 500;
+    font-weight: 600;
+    transition: 0.2s ease;
+    margin-bottom: 12px;
 }
 
 .btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.45);
 }
 
 .btn-cancel {
     background: transparent;
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    margin-top: 12px;
-    color: var(--text);
+    border: 1px solid rgba(255,255,255,0.15);
+    color: var(--muted);
 }
 
 .btn-cancel:hover {
-    background: rgba(255, 255, 255, 0.06);
+    background: rgba(255,255,255,0.06);
 }
 
-/* Чтобы кнопка внутри <a> не ломалась */
 a button {
     width: 100%;
 }
